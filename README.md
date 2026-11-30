@@ -49,6 +49,8 @@ This project demonstrates practical front-end web development skills, including 
 
 Developed by Mickoryn
 
+© 2026 Mickoryn. All rights reserved.
+
 ## 📄 License
 
 This project is created for educational and portfolio purposes.
